@@ -21,7 +21,7 @@
         "@vee-validate/rules": "^4.9.1",
         "@vitejs/plugin-vue": "^4.2.3",
         "chartjs-chart-funnel": "^4.2.1",
-        "dompurify": "^3.1.7",
+        "dompurify": "^3.5.1",
         "dotenv": "^16.4.7",
         "fast-csv": "^5.0.5",
         "flatpickr": "^4.6.13",
