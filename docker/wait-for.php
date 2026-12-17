@@ -27,7 +27,7 @@ do {
             PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
         ]);
 
-        $redis = new Redis();
+        $redis = new Redis;
 
         if (! $redis->connect($redisHost, $redisPort, 3)) {
             throw new RuntimeException('Redis connection refused');
@@ -40,7 +40,7 @@ do {
         $pong = $redis->ping();
 
         if ($pong === true || $pong === '+PONG' || strtoupper((string) $pong) === 'PONG') {
-            echo "[wait-for] MariaDB and Redis are ready.".PHP_EOL;
+            echo '[wait-for] MariaDB and Redis are ready.'.PHP_EOL;
 
             exit(0);
         }
